@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>REZOOM — Your Day Doesn't Stop Because Your Car Did</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --dusk:#2B3A4A; --paper:#FFF8F0; --honey:#C98A3E;
+    --soft:#7C9CB3; --text2:#5C6B78; --hairline:#EAE0D3;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  body{background:var(--paper); color:var(--dusk); font-family:'Nunito Sans',sans-serif; line-height:1.65; -webkit-font-smoothing:antialiased;}
+  h1,h2{font-family:'Lora',serif; font-weight:500; color:var(--dusk);}
+  .wrap{max-width:1040px; margin:0 auto; padding:0 40px;}
+  a{color:inherit;}
+  :focus-visible{outline:2px solid var(--honey); outline-offset:3px;}
+  @media (prefers-reduced-motion: reduce){ *{animation:none!important; transition:none!important;} }
+
+  nav{padding:30px 0;}
+  nav .wrap{display:flex; justify-content:space-between; align-items:center;}
+  .logo{font-family:'Lora',serif; font-size:22px; font-weight:600;}
+  .navlinks{display:flex; gap:32px; align-items:center; font-size:14px; color:var(--text2);}
+  .cta-small{background:var(--dusk); color:var(--paper); padding:10px 20px; border-radius:24px; font-weight:600; font-size:14px; text-decoration:none;}
+
+  .hero{padding:70px 0 40px; text-align:center;}
+  .hero h1{font-size:46px; line-height:1.3; max-width:680px; margin:0 auto 22px;}
+  .hero .sub{font-size:18px; color:var(--text2); max-width:520px; margin:0 auto 40px;}
+  .cta-primary{display:inline-block; background:var(--honey); color:white; padding:15px 32px; border-radius:24px; font-weight:700; text-decoration:none; font-size:15px;}
+
+  .arc-wrap{max-width:760px; margin:60px auto 0; padding:0 20px;}
+  .arc-caption{display:flex; justify-content:space-between; font-size:13px; color:var(--text2); margin-top:14px; font-weight:600;}
+
+  section{padding:80px 0; border-top:1px solid var(--hairline);}
+  .kicker{font-size:13px; color:var(--honey); text-transform:uppercase; letter-spacing:0.1em; margin-bottom:16px; font-weight:700;}
+  section h2{font-size:32px; margin-bottom:20px; max-width:600px;}
+  section p{font-size:17px; color:var(--text2); max-width:600px;}
+  .center{text-align:center; margin:0 auto;}
+  .center h2, .center p{margin-left:auto; margin-right:auto;}
+
+  .moments{display:flex; gap:32px; margin-top:48px; max-width:900px; margin-left:auto; margin-right:auto;}
+  .moment{text-align:center; flex:1;}
+  .moment .ic{width:52px; height:52px; margin:0 auto 16px; border-radius:50%; background:var(--paper); border:2px solid var(--honey); display:flex; align-items:center; justify-content:center; font-size:22px;}
+  .moment h3{font-family:'Lora',serif; font-size:18px; margin-bottom:8px; font-weight:600;}
+  .moment p{font-size:14px; color:var(--text2); max-width:none;}
+
+  .partners{background:var(--dusk); color:var(--paper);}
+  .partners h2{color:var(--paper);}
+  .partners p{color:#C6D2DC;}
+  .partners .wrap{display:flex; justify-content:space-between; align-items:center; gap:40px; flex-wrap:wrap;}
+
+  footer{padding:40px 0; border-top:1px solid var(--hairline);}
+  footer .wrap{display:flex; justify-content:space-between; align-items:center; font-size:13px; color:var(--text2); flex-wrap:wrap; gap:12px;}
+
+  @media (max-width:720px){
+    .hero h1{font-size:32px;}
+    .moments{grid-template-columns:1fr;}
+    .partners .wrap{flex-direction:column; align-items:flex-start;}
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <div class="logo">REZOOM</div>
+    <div class="navlinks">
+      <span>For Partners</span>
+      <a class="cta-small" href="mailto:partners@rezoommobility.com">Start a Conversation</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <h1>Your day doesn't stop because your car did.</h1>
+    <p class="sub">When a member breaks down, the tow and a replacement vehicle arrive together — so the meeting, the flight, or the drive home happens anyway.</p>
+    <a class="cta-primary" href="mailto:partners@rezoommobility.com">Start a Conversation</a>
+
+    <div class="arc-wrap">
+      <svg viewBox="0 0 720 260" width="100%" xmlns="http://www.w3.org/2000/svg">
+        <path d="M 40 220 Q 360 20 680 220" fill="none" stroke="#E4D4BC" stroke-width="3" stroke-dasharray="2 10" stroke-linecap="round"/>
+        <path d="M 40 220 Q 360 20 680 220" fill="none" stroke="var(--honey)" stroke-width="3" stroke-linecap="round" stroke-dasharray="720" stroke-dashoffset="0"/>
+        <circle cx="40" cy="220" r="7" fill="#2B3A4A"/>
+        <circle cx="230" cy="82" r="7" fill="#C1401F" fill-opacity="0"/>
+        <circle cx="230" cy="82" r="9" fill="white" stroke="#C1401F" stroke-width="2.5"/>
+        <circle cx="470" cy="82" r="6" fill="var(--honey)"/>
+        <circle cx="680" cy="220" r="7" fill="#2B3A4A"/>
+        <text x="40" y="248" font-size="13" fill="#5C6B78" text-anchor="middle" font-family="Nunito Sans, sans-serif" font-weight="600">Morning</text>
+        <text x="230" y="60" font-size="13" fill="#C1401F" text-anchor="middle" font-family="Nunito Sans, sans-serif" font-weight="700">Breakdown</text>
+        <text x="470" y="60" font-size="13" fill="#5C6B78" text-anchor="middle" font-family="Nunito Sans, sans-serif" font-weight="600">Back on schedule</text>
+        <text x="680" y="248" font-size="13" fill="#5C6B78" text-anchor="middle" font-family="Nunito Sans, sans-serif" font-weight="600">Evening</text>
+      </svg>
+    </div>
+  </div>
+</header>
+
+<section>
+  <div class="wrap center" style="max-width:640px;">
+    <div class="kicker">The Gap</div>
+    <h2>Existing benefits fix the money. Not the moment.</h2>
+    <p>AAA's trip interruption coverage, insurance rental-reimbursement, extended-warranty benefits — all of it eventually makes you whole. None of it changes what the actual afternoon looks like: waiting, calling around, missing what you had planned.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap center" style="max-width:640px;">
+    <div class="kicker">The Shift</div>
+    <h2>The tow arrives. So does your next ride.</h2>
+    <p>REZOOM delivers a qualifying replacement vehicle the same visit as the tow — no claim, no waiting on approval. The day you had planned keeps happening.</p>
+  </div>
+    <div class="moments">
+      <div class="moment">
+        <div class="ic">📍</div>
+        <h3>It happens anywhere</h3>
+        <p>A mile from home or a thousand — the trigger is the same.</p>
+      </div>
+      <div class="moment">
+        <div class="ic">🚗</div>
+        <h3>It happens together</h3>
+        <p>Tow and replacement, one visit, same hour.</p>
+      </div>
+      <div class="moment">
+        <div class="ic">🔁</div>
+        <h3>It comes full circle</h3>
+        <p>A second phase already in development reunites you with your own car. Detail under NDA.</p>
+      </div>
+    </div>
+</section>
+
+<section class="partners">
+  <div class="wrap">
+    <div>
+      <div class="kicker">For Partners</div>
+      <h2>A better member moment, on the infrastructure you run today.</h2>
+      <p>REZOOM integrates with the roadside, insurance, and fleet systems already in place. Currently in conversation with select partners.</p>
+    </div>
+    <a class="cta-primary" href="mailto:partners@rezoommobility.com">Start a Conversation</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>REZOOM — Non-confidential overview. Technical detail available under NDA.</span>
+    <span>partners@rezoommobility.com</span>
+  </div>
+</footer>
+
+</body>
+</html>
